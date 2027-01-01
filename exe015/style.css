@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(39, 39, 39);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: rgb(245, 189, 35);
+    background-color:rgba(196, 160, 255, 0.425);
+}
+
+h2 {
+    color: rgb(0, 0, 0);
+    background-color: beige;
+}
+
+p {
+    color: black;
+    background-color: beige;
+}

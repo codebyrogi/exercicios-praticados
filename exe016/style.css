@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+.inicial {
+    background-color: rgb(59, 32, 82);
+
+    h1 {
+        color: rgb(255, 255, 255);
+        text-align: center;
+        font-family: monospace;
+        text-transform: uppercase;
+        }
+
+    .container {
+        background-color: rgb(148, 104, 168);
+        padding: 20px;
+        border-radius: 10px;
+        }   
+
+}
+
+.cs2 {
+    background-color: #E48716;
+
+    h1 {
+        color: rgb(0, 0, 0);
+        text-align: center;
+        font-family: monospace;
+        text-transform: uppercase;
+        }
+
+    .container {
+        background-color: #141414;
+        padding: 20px;
+        border-radius: 10px;
+        }
+}
+
+.destiny {
+    background-color: black;
+
+    h1 {
+        color: rgb(253, 251, 251);
+        text-align: center;
+        font-family: monospace;
+        text-transform: uppercase;
+        }
+
+    .container {
+        background-image: linear-gradient(to bottom, black, #27595A, black);
+        padding: 20px;
+        border-radius: 10px;
+        }
+}
+
+.eurotruck {
+    background-color: #2D2908;
+
+    h1 {
+        color: rgb(253, 251, 251);
+        text-align: center;
+        font-family: monospace;
+        text-transform: uppercase;
+        }
+
+    .container {
+        background-image: linear-gradient(to bottom, #494b4a, #FFDCBA, #433E13, black);
+        padding: 20px;
+        border-radius: 10px;
+        }
+}
+
+
+.kingdom {
+    background-color: #84A0B9;
+
+    h1 {
+        color: rgb(253, 251, 251);
+        text-align: center;
+        font-family: monospace;
+        text-transform: uppercase;
+        }
+    
+    .container {
+        background-image: linear-gradient(to bottom, #E5E8FF, #D8EBFE, #DFE3F8, #B0B0B0, #39351C);
+        padding: 20px;
+        border-radius: 10px;
+        }
+}
+
+
+
+div {
+    display: flex;
+    justify-content: center;
+}
+
+
+
